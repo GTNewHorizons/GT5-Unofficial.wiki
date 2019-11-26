@@ -29,4 +29,4 @@ Welcome to the GT5-Unofficial wiki!
 4. On the right hand panel, click on Gradle and find runClient under tasks/forgegradle. Right click it then click run.
 ![fig. 8](https://media.discordapp.net/attachments/648723216747069441/648732459621416970/idea4.png)
 5. Once you see the loading screen, you should be ready to make changes to the project.
-![fig. 9](https://cdn.discordapp.com/attachments/648723216747069441/648732470866345986/idea5.
+![fig. 9](https://cdn.discordapp.com/attachments/648723216747069441/648732470866345986/idea5.png)
